@@ -618,12 +618,14 @@ export const comingSoon = [
 export const team = [
   {
     "name": "Sameer",
-    "role": "Team Leader · Co-founder, FLAREON",
-    "bio": "President of FLAREON Club and Vice President of the Disaster Risk Reduction Club under college administration."
+    "role": "Team Leader · Founder of FLAREON",
+    "image": "sameer.jpg",
+    "bio": "Founder and President of FLAREON Club, and Vice President of the Disaster Risk Reduction Club under college administration."
   },
   {
     "name": "Kumar Jitin",
-    "role": "Team Member · Co-founder, FLAREON",
-    "bio": "Vice President of FLAREON Club and core member of the Disaster Risk Reduction Club under college administration."
+    "role": "Team Member · Founder of FLAREON",
+    "image": "kumarjitin.jpg",
+    "bio": "Founder and Vice President of FLAREON Club, and core member of the Disaster Risk Reduction Club under college administration."
   }
 ];
