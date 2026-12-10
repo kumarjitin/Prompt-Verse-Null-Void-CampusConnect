@@ -22,7 +22,9 @@ function About(){return <><div className="about-grid"><div><p>CampusConnect brin
 function MarqueeCard({e,duplicate}:{e:Event,duplicate:boolean}) {
   return <Link className="event-card marquee-card" href={`/event/${e.id}`} tabIndex={duplicate?-1:undefined} aria-hidden={duplicate||undefined} aria-label={`View ${e.name}`}>
     <img className="event-art" src={`/art/${marqueeArtwork(e)}.webp`} onError={ev=>{if(!ev.currentTarget.dataset.failed){ev.currentTarget.dataset.failed='1';ev.currentTarget.src=art(e)}}} alt="" draggable={false}/>
-    <div className="card-body"><div className="card-top"><span className="pill">{e.category}{e.source==='demo'?' · Demo':''}</span><span className="date">{e.date}</span></div><h3>{e.name}</h3><p>{e.description}</p><div className="card-foot marquee-meta">{marqueeMeta(e).map((m,i)=><span key={i}>{m}</span>)}</div></div>
+    <div className="card-body"><div className="card-top"><span className="pill">{e.category}{e.source==='demo'?' · Demo':''}</span><span className="date">{e.date}</span></div><h3>{e.name}</h3><p>{e.description}</p><div className="card-foot marquee-meta">{marqueeMeta(e).map((m: string, i: number) => (
+  <span key={i}>{m}</span>
+))}</div></div>
   </Link>;
 }
 function MarqueeRow({row}:{row:(typeof marqueeRows)[number]}) {
