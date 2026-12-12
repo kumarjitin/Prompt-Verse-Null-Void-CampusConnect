@@ -1,4 +1,69 @@
-# CampusConnect — Team Null&Void
+# 🚀 CampusConnect — Team Null&Void
+
+**An AI-assisted, vibe-coded campus event discovery platform built for the ISTE Prompt Verse competition.**
+
+<p align="center">
+  <a href="https://campusconnect-ecru-three.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_Live_Demo-CampusConnect-blue?style=for-the-badge" />
+  </a>
+</p>
+
+## 💡 About the Project
+
+CampusConnect started as a vibe-coding experiment during **ISTE's Prompt Verse** competition. The idea was to take a concept, experiment with AI prompts, and turn it into a functional frontend experience.
+
+Built as part of **Team Null&Void**, the project explores a centralized platform for discovering campus events, exploring event details, and managing demo registrations.
+
+Rather than starting with a traditional development workflow, we experimented with AI-assisted development, prompt engineering, UI generation, and iterative refinement to bring the idea to life.
+
+## ✨ Key Features
+
+- 🎨 Moving-card homepage with animated event marquees.
+- 🔍 Event discovery with category filters and search.
+- 📅 Upcoming events and past event archive.
+- 🖼️ Event gallery and poster-based browsing.
+- 📋 Individual event detail pages.
+- 📝 Frontend demo registration and My Events section.
+- 💬 Anonymous feedback demonstration.
+- 🌗 Dark and light themes.
+- 📱 Responsive layouts and navigation.
+
+## 🛠️ Tech Stack
+
+- **Framework:** Next.js (App Router)
+- **Frontend:** React, TypeScript
+- **Styling:** Tailwind CSS, Custom CSS
+- **Animations:** CSS Marquee Animations
+- **Deployment:** Vercel
+- **Development Approach:** AI-assisted development & Prompt Engineering
+
+## 👥 Team Null&Void
+
+- **Sameer** — Team Leader
+- **Kumar Jitin** — Team Member
+
+## ⚙️ Development Notes
+
+The project currently focuses on the frontend experience. Event data, registrations, and feedback use local demonstration functionality. A production backend, authentication, database integration, and real-time features are part of the proposed roadmap, not implemented functionality.
+
+## 🚀 Run Locally
+
+```bash
+git clone <repository-url>
+cd CampusConnect
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+## 🔗 Live Project
+
+**[Explore CampusConnect](https://campusconnect-ecru-three.vercel.app/)**
+
+---
+
+*An experiment in turning prompts into products — learning, building, and exploring what AI-assisted development can make possible.* 🤖
 
 A competition frontend inspired by the supplied moving-card homepage. Next.js App Router, React, TypeScript, Tailwind CSS (configured; custom CSS handles the reference styling), Framer Motion remains installed for future animations. The homepage now uses CSS-only horizontal marquee tracks, pauses on hover/focus or by button, and respects reduced-motion preferences.
 
